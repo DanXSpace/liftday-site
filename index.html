@@ -17,53 +17,427 @@
   <meta property="og:image" content="https://useliftday.com/images/social-preview.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="LiftDay: Log your lifts. Know what to lift next. Beside the headline, two app screens: logging a 140 lb squat set for 6 reps, and a suggestion to drop Romanian deadlifts to 127.5 lb.">
+  <meta property="og:image:alt" content="LiftDay: Log your lifts. Know what to lift next.">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/brand/liftmark-primary.svg" type="image/svg+xml">
   <link rel="icon" href="/brand/favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="/brand/apple-touch-icon.png">
-  <link rel="stylesheet" href="/style.css?v=b3140db4b7ae">
+  <link rel="stylesheet" href="/style.css?v=20261203">
 </head>
-<body>
-  <div class="wrap wrap-wide">
-    <header class="site-header">
-      <a href="/"><img src="/brand/wordmark-horizontal.svg" alt="LiftDay" width="160" height="52"></a>
-    </header>
+<body class="home">
 
-    <main>
-      <section class="hero">
-        <div class="hero-copy">
-          <h1>Log your lifts. <span class="accent">Know what to lift next.</span></h1>
-          <p class="lede">LiftDay is an iPhone training log that turns the sets you log into weight and rep targets for your next workout.</p>
-          <p class="cta"><a class="button" href="https://testflight.apple.com/join/mqCatHwe">Join the beta on TestFlight</a></p>
-          <p class="status">Free public beta for iPhone, iOS 17 or later. Coming to the App Store.</p>
-        </div>
-        <figure class="recommendation">
-          <img src="/images/suggestion.webp" width="264" height="256"
-               alt="LiftDay's Romanian deadlift suggestion card with options to see why, apply, or dismiss.">
-          <figcaption>After missed sets in two consecutive sessions, LiftDay suggests going from 135 lb to 127.5 lb for 12 reps. Sample data.</figcaption>
-        </figure>
-      </section>
-
-      <section class="first-workout" aria-labelledby="first-workout-title">
-        <div>
-          <h2 id="first-workout-title">Your first workout</h2>
-          <p>Set up a workout template, log your sets, and see what weight and reps to aim for next time.</p>
-        </div>
-        <img src="/images/log-set.webp" width="208" height="189" loading="lazy"
-             alt="LiftDay's Log Set sheet with a squat target of 140 lb for 6 reps and a Save Set button.">
-      </section>
-
-      <ul class="features">
-        <li><strong>Build a workout template</strong> <span>Make a template by hand, answer a short form, or describe what you want to Apple Intelligence.</span></li>
-        <li><strong>A weekly review</strong> <span>A short look back at your week: what went up, what stalled, what's next.</span></li>
-        <li><strong>Private by design</strong> <span>LiftDay stores your training log on your iPhone. No LiftDay account required.</span></li>
-      </ul>
-    </main>
-
-    <footer>
-      <p><a href="/support/">Support</a> · <a href="/privacy/">Privacy Policy</a> · <a href="mailto:support@useliftday.com">support@useliftday.com</a></p>
-    </footer>
+<header class="hdr">
+  <div class="frame">
+    <a class="hdr-logo" href="/"><img src="/brand/wordmark-horizontal.svg" alt="LiftDay" width="144" height="47"></a>
+    <nav aria-label="Primary">
+      <a class="nl" href="#week">How it works</a>
+      <a class="nl" href="#progression">Progression</a>
+      <a class="nl" href="#privacy">Privacy</a>
+      <a class="btn btn-sm" href="https://testflight.apple.com/join/mqCatHwe">Join the beta</a>
+    </nav>
   </div>
+</header>
+
+<main id="top">
+  <div class="frame">
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="label"><span class="status-dot" aria-hidden="true"></span>Public beta · iPhone · iOS 17+</span>
+        <h1 class="display">Log your lifts.<span class="l2">Know what to lift next.</span></h1>
+        <p class="lede">A strength training log that turns the sets you log into <b>weight and rep targets for your next workout</b> — and tells you why.</p>
+        <div class="cta-row">
+          <a class="btn" href="https://testflight.apple.com/join/mqCatHwe">Join the beta on TestFlight <span class="arr" aria-hidden="true">→</span></a>
+          <a class="link-quiet" href="#week">See a week with LiftDay</a>
+        </div>
+        <p class="fine">Free. No account. Coming to the App Store.</p>
+      </div>
+
+      <div class="hero-stage" aria-label="LiftDay Today screen">
+        <div class="anno l" style="top: 168px; --w: 8px"><b>The day, set</b>Split &amp; sets from your plan</div>
+        <div class="anno r" style="top: 300px; --w: 8px"><b>Find your weight</b>Calibration on a first session</div>
+        <div class="anno l" style="top: 430px; --w: 8px"><b>Rep range</b>Double progression</div>
+        <div class="iphone">
+          <div class="screen"><img src="/images/screen-today.webp" width="660" height="1433" alt="LiftDay's Today screen: Squat / Bench, 8 exercises, 28 sets. First up, Barbell Back Squat, 6 to 8 reps for 3 sets."></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SPEC STRIP -->
+    <section class="strip" aria-label="LiftDay at a glance">
+      <div><div class="v num">30<small>S</small></div><div class="k">From a few questions to a full split</div></div>
+      <div><div class="v num">68</div><div class="k">Exercises, each with a looping demo and form cues</div></div>
+      <div><div class="v num">0</div><div class="k">Accounts, sign-ins or cloud workout storage</div></div>
+      <div><div class="v">CSV</div><div class="k">Your full history, exported any time</div></div>
+    </section>
+
+    <!-- A WEEK -->
+    <section class="sec" id="week">
+      <aside class="rail"><div class="rail-inner">
+        <span class="label">How it works</span>
+        <p class="note">Tap a moment. The phone shows what you'd see.</p>
+      </div></aside>
+      <div class="sec-body">
+        <h2 class="h2 rv">A week with LiftDay.</h2>
+        <p class="body rv">No spreadsheet to set up, no guessing at the rack. You decide how often you train; LiftDay keeps the numbers.</p>
+
+        <div class="week">
+          <ol class="steps" id="steps">
+            <li class="step on" data-img="/images/screen-plan.webp" data-cap="Build My Plan" data-alt="Build My Plan form with goal, equipment, days per week and session length.">
+              <button type="button" aria-pressed="true"><span class="when">Sun, evening</span><span class="what">Build your plan</span>
+                <span class="detail"><span>Answer a few tapped questions — goal, equipment, days a week, session length — and get a structured split in about 30 seconds. On an iPhone with Apple Intelligence you can describe it in your own words instead; it fills the form on-device for you to check.</span></span></button>
+            </li>
+            <li class="step" data-img="/images/screen-today.webp" data-cap="Today" data-alt="Today screen showing the day's exercises with rep ranges.">
+              <button type="button" aria-pressed="false"><span class="when">Mon, 6:10</span><span class="what">Open Today</span>
+                <span class="detail"><span>The day's exercises, each with its weight, sets and rep range. New lift? A short calibration helps you find a starting weight on the first session.</span></span></button>
+            </li>
+            <li class="step" data-img="/images/screen-workout.webp" data-cap="Focused workout" data-alt="Focused workout logging a set.">
+              <button type="button" aria-pressed="false"><span class="when">Mon, 6:14</span><span class="what">Log the set</span>
+                <span class="detail"><span>Focused workout shows one exercise at a time. Weighted, bodyweight and timed sets each log in a couple of taps.</span></span></button>
+            </li>
+            <li class="step" data-img="/images/screen-review.webp" data-cap="Weekly Review" data-alt="Weekly Review with sessions, volume and PRs.">
+              <button type="button" aria-pressed="false"><span class="when">Sun, again</span><span class="what">Read your week</span>
+                <span class="detail"><span>Sessions, muscle-group volume and PRs, worked out from your own numbers. With Apple Intelligence, a short written summary too — written on your iPhone.</span></span></button>
+            </li>
+            <li class="step" data-img="/images/screen-history.webp" data-cap="History" data-alt="History chart of a lift's top set over time.">
+              <button type="button" aria-pressed="false"><span class="when">Month three</span><span class="what">Look back</span>
+                <span class="detail"><span>Top-set and volume charts for every lift, and your body weight alongside if you connect Apple Health.</span></span></button>
+            </li>
+          </ol>
+
+          <div class="week-device">
+            <div class="iphone"><div class="screen" id="weekScreen">
+              <img src="/images/screen-plan.webp" width="660" height="1433" loading="lazy" alt="Build My Plan form with goal, equipment, days per week and session length.">
+            </div></div>
+            <div class="cap label" id="weekCap" aria-live="polite">Build My Plan</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROGRESSION -->
+    <section class="sec" id="progression">
+      <aside class="rail"><div class="rail-inner">
+        <span class="label">Progression</span>
+        <p class="note">Double progression: reps first, then weight.</p>
+      </div></aside>
+      <div class="sec-body">
+        <div class="split">
+          <div>
+            <h2 class="h2 rv">Every target comes with its reasons.</h2>
+            <p class="body rv">Hit the top of your rep range and the weight goes up next time. Land inside it and you stay put. Keep missing and LiftDay suggests a lighter weight — with the exact sessions behind the call.</p>
+
+            <div class="sim" aria-label="Try it: a squat session">
+              <div class="sim-head">
+                <span class="ex">Barbell Back Squat</span>
+                <span class="tg num">185 lb · 6–8 reps · 3 sets</span>
+              </div>
+              <div class="sets" id="sets"></div>
+              <div class="verdict" id="verdict" aria-live="polite">
+                <div class="glyph" id="vGlyph" aria-hidden="true">=</div>
+                <div><div class="vt" id="vTitle"></div><div class="vd" id="vDesc"></div></div>
+              </div>
+              <div class="sim-foot">Try it — change the reps. Sample numbers.</div>
+            </div>
+          </div>
+
+          <div class="side-device">
+            <div class="seg" role="group" aria-label="Suggestion view">
+              <button type="button" aria-pressed="true" data-src="/images/screen-suggestion.webp">Suggestion</button>
+              <button type="button" aria-pressed="false" data-src="/images/screen-why-suggestion.webp">Why this suggestion?</button>
+            </div>
+            <div class="iphone"><div class="screen" id="suggScreen">
+              <img src="/images/screen-suggestion.webp" width="660" height="1433" loading="lazy" alt="A Suggestion card proposing a lighter squat weight after missed sets.">
+            </div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- REST -->
+    <section class="sec" id="rest">
+      <aside class="rail"><div class="rail-inner">
+        <span class="label">Rest timer</span>
+        <p class="note">Lock Screen and Dynamic Island.</p>
+      </div></aside>
+      <div class="sec-body">
+        <h2 class="h2 rv">Rest without unlocking.</h2>
+        <p class="body rv">Log a set and the rest countdown follows you to the Lock Screen and Dynamic Island. Skip it or add 30 seconds right there — your phone can stay in your pocket.</p>
+
+        <div class="rest-phones">
+          <div class="rest-phone-col">
+            <div class="iphone has-live-island" aria-label="Rest timer Live Activity on iPhone Lock Screen, interactive">
+              <div class="screen">
+                <div class="lock-screen">
+                  <div class="ls-status" aria-hidden="true">
+                    <span>9:41</span>
+                    <div class="island"><img src="/brand/liftmark-inverse.svg" width="16" height="16" alt=""><span class="t" id="islandT">3:00</span></div>
+                    <span class="ls-icons">
+                      <svg width="13" height="9" viewBox="0 0 14 10" fill="currentColor" aria-hidden="true"><rect x="0" y="6.5" width="2.2" height="3.5" rx=".6"/><rect x="3.5" y="4.5" width="2.2" height="5.5" rx=".6"/><rect x="7" y="2.2" width="2.2" height="7.8" rx=".6"/><rect x="10.5" y="0" width="2.2" height="10" rx=".6"/></svg>
+                      <svg width="19" height="9" viewBox="0 0 22 10" fill="none" aria-hidden="true"><rect x=".75" y=".75" width="17.5" height="8.5" rx="2.4" stroke="currentColor" stroke-opacity=".55" stroke-width="1.2"/><rect x="2.2" y="2.2" width="13.2" height="5.6" rx="1.2" fill="#34C759"/><path d="M20 3.4v3.2a1.4 1.4 0 0 0 0-3.2Z" fill="currentColor" fill-opacity=".55"/></svg>
+                    </span>
+                  </div>
+                  <div class="clock" aria-hidden="true">
+                    <div class="d">Monday, December 7</div>
+                    <div class="h">6:21</div>
+                  </div>
+                  <div class="la">
+                    <div class="la-top"><img src="/brand/liftmark-inverse.svg" width="16" height="16" alt="">Rest · Back Squat</div>
+                    <div class="la-main">
+                      <div>
+                        <div class="la-time" id="laT" role="timer">3:00</div>
+                        <div class="la-next">Next: set 2 · 185 × 8</div>
+                      </div>
+                      <div class="la-btns">
+                        <button type="button" id="laSkip">Skip</button>
+                        <button type="button" id="laPlus" class="primary">+30 s</button>
+                      </div>
+                    </div>
+                    <div class="la-bar"><i id="laBar"></i></div>
+                  </div>
+                  <div class="ls-bottom" aria-hidden="true">
+                    <span class="ls-btn-dot">⚡</span>
+                    <span class="ls-btn-dot">◎</span>
+                  </div>
+                  <div class="ls-homebar" aria-hidden="true"></div>
+                </div>
+              </div>
+            </div>
+            <div class="cap label">Lock Screen — try Skip or +30 s</div>
+          </div>
+
+          <div class="rest-phone-col">
+            <div class="iphone">
+              <div class="screen">
+                <img src="/images/screen-rest.webp" width="660" height="1433" loading="lazy" alt="Full-screen rest timer at 2:44 of 3:00, with −15 s, +30 s and Skip rest.">
+              </div>
+            </div>
+            <div class="cap label">In-app rest timer</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRIVACY -->
+    <section class="sec" id="privacy">
+      <aside class="rail"><div class="rail-inner">
+        <span class="label">Privacy</span>
+        <p class="note">Read the full <a class="link-quiet" href="/privacy/">privacy policy</a>.</p>
+      </div></aside>
+      <div class="sec-body">
+        <h2 class="h2 rv">Your log lives on your iPhone.</h2>
+        <p class="body rv">There's no LiftDay account, so there's nothing to sign in to and nothing of yours on our servers.</p>
+        <dl class="ledger">
+          <div class="row"><dt>Where it's stored</dt><dd>On your iPhone <span>— not in a LiftDay cloud</span></dd></div>
+          <div class="row"><dt>Account</dt><dd>None <span>— open the app and start</span></dd></div>
+          <div class="row"><dt>AI</dt><dd>On-device Apple Intelligence <span>— optional; everything works without it</span></dd></div>
+          <div class="row"><dt>Apple Health</dt><dd>Optional <span>— save workouts and weigh-ins, chart body weight</span></dd></div>
+          <div class="row"><dt>Leaving</dt><dd>Export everything to CSV <span>— from Settings, any time</span></dd></div>
+        </dl>
+
+        <div class="pair">
+          <figure>
+            <figcaption><span class="h3">Weekly Review</span><span>Volume, PRs, what's next</span></figcaption>
+            <div class="crop" style="--fade: var(--carbon)"><div class="iphone"><div class="screen"><img src="/images/screen-review.webp" width="660" height="1433" alt="Weekly Review screen." loading="lazy"></div></div></div>
+          </figure>
+          <figure>
+            <figcaption><span class="h3">History</span><span>Every lift, charted</span></figcaption>
+            <div class="crop" style="--fade: var(--carbon)"><div class="iphone"><div class="screen"><img src="/images/screen-history.webp" width="660" height="1433" alt="History screen with a progress chart." loading="lazy"></div></div></div>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- CLOSE -->
+    <section class="close">
+      <div class="close-main">
+        <span class="label">Launch</span>
+        <h2 class="display" style="margin-top: 18px">Every coach feature, free during launch.</h2>
+        <p class="body" style="margin-bottom: 30px">Plans, Suggestions, Weekly Review and the Lock Screen timer are all in the public beta now.</p>
+        <a class="btn" href="https://testflight.apple.com/join/mqCatHwe">Join the beta on TestFlight <span class="arr" aria-hidden="true">→</span></a>
+      </div>
+      <div class="close-side">
+        <img src="/brand/liftmark-primary.svg" alt="" width="56" height="56">
+        <p class="body" style="font-size: 14px">iPhone, iOS 17 or later. Apple Intelligence features need a supported iPhone; everything else works on all of them.</p>
+        <p class="fine" style="margin-top: 0">LiftDay isn't medical advice. Check with a doctor or physio before training around an injury or health condition.</p>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="frame">
+    <span>© 2026 LiftDay</span>
+    <nav aria-label="Footer">
+      <a href="/support/">Support</a>
+      <a href="/privacy/">Privacy Policy</a>
+      <a href="mailto:support@useliftday.com">support@useliftday.com</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+(() => {
+  const prefersReducedMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  function crossfadeScreen(screenEl, src, alt) {
+    const current = screenEl.querySelector('img:last-child');
+    if (current && current.getAttribute('src') === src) return;
+    const nextImg = new Image();
+    nextImg.src = src;
+    nextImg.alt = alt || '';
+    nextImg.className = 'off';
+    screenEl.appendChild(nextImg);
+    const reveal = () => requestAnimationFrame(() => {
+      nextImg.classList.remove('off');
+      setTimeout(() => {
+        [...screenEl.querySelectorAll('img')].forEach(img => img !== nextImg && img.remove());
+      }, prefersReducedMotion ? 0 : 380);
+    });
+    nextImg.complete ? reveal() : (nextImg.onload = reveal);
+  }
+
+  const stepItems = [...document.querySelectorAll('#steps .step')];
+  const weekScreenEl = document.getElementById('weekScreen');
+  const weekCaptionEl = document.getElementById('weekCap');
+  stepItems.forEach(stepItem => {
+    new Image().src = stepItem.dataset.img;
+    stepItem.querySelector('button').addEventListener('click', () => {
+      stepItems.forEach(other => {
+        const isActive = other === stepItem;
+        other.classList.toggle('on', isActive);
+        other.querySelector('button').setAttribute('aria-pressed', isActive);
+      });
+      crossfadeScreen(weekScreenEl, stepItem.dataset.img, stepItem.dataset.alt);
+      weekCaptionEl.textContent = stepItem.dataset.cap;
+    });
+  });
+
+  const suggestionButtons = [...document.querySelectorAll('.seg button')];
+  const suggestionScreenEl = document.getElementById('suggScreen');
+  suggestionButtons.forEach(button => {
+    new Image().src = button.dataset.src;
+    button.addEventListener('click', () => {
+      suggestionButtons.forEach(other => other.setAttribute('aria-pressed', other === button));
+      crossfadeScreen(
+        suggestionScreenEl,
+        button.dataset.src,
+        button.textContent === 'Suggestion'
+          ? 'A Suggestion card proposing a lighter squat weight after missed sets.'
+          : 'Why this suggestion: missed targets in 3 workouts in a row at 185 lb, 5 of 6 reps.'
+      );
+    });
+  });
+
+  const REP_FLOOR = 6;
+  const REP_TOP = 8;
+  const repsBySet = [8, 7, 7];
+  const setsContainer = document.getElementById('sets');
+  const verdictEl = document.getElementById('verdict');
+  setsContainer.innerHTML = repsBySet.map((_, index) => `
+    <div class="set">
+      <div class="label">Set ${index + 1}</div>
+      <div class="reps num" id="r${index}"></div>
+      <div class="stepper">
+        <button type="button" data-index="${index}" data-delta="-1" aria-label="Set ${index + 1}: one rep fewer">−</button>
+        <button type="button" data-index="${index}" data-delta="1" aria-label="Set ${index + 1}: one rep more">+</button>
+      </div>
+    </div>`).join('');
+  setsContainer.addEventListener('click', event => {
+    const button = event.target.closest('button');
+    if (!button) return;
+    const index = +button.dataset.index;
+    repsBySet[index] = Math.max(0, Math.min(12, repsBySet[index] + +button.dataset.delta));
+    renderVerdict();
+  });
+  function renderVerdict() {
+    repsBySet.forEach((reps, index) => {
+      const valueEl = document.getElementById('r' + index);
+      valueEl.textContent = reps;
+      valueEl.className = 'reps num' + (reps < REP_FLOOR ? ' lo' : reps >= REP_TOP ? ' top' : '');
+    });
+    let glyph = '=';
+    let title = 'Next session: 185 lb again.';
+    let description = 'Inside the range. Aim for one more rep on the sets that didn’t reach 8.';
+    let shouldAddWeight = false;
+    if (repsBySet.every(reps => reps >= REP_TOP)) {
+      shouldAddWeight = true;
+      glyph = '↑';
+      title = 'Next session: add weight.';
+      description = 'Every set reached the top of the 6–8 range, so the target moves up and the reps start again at 6.';
+    } else if (repsBySet.some(reps => reps < REP_FLOOR)) {
+      glyph = '!';
+      description = 'A set fell below the 6-rep floor. One bad day isn’t a trend — after 3 workouts in a row like this, LiftDay suggests 5% lighter (175 lb) and lists those workouts.';
+    }
+    verdictEl.classList.toggle('up', shouldAddWeight);
+    document.getElementById('vGlyph').textContent = glyph;
+    document.getElementById('vTitle').textContent = title;
+    document.getElementById('vDesc').textContent = description;
+  }
+  renderVerdict();
+
+  const INITIAL_REST_SECONDS = 180;
+  let totalSeconds = INITIAL_REST_SECONDS;
+  let remainingSeconds = INITIAL_REST_SECONDS;
+  let timerInterval = null;
+  const liveTimeEl = document.getElementById('laT');
+  const islandTimeEl = document.getElementById('islandT');
+  const progressBarEl = document.getElementById('laBar');
+  const formatClock = seconds => `${Math.floor(seconds / 60)}:${String(seconds % 60).padStart(2, '0')}`;
+  function paintTimer() {
+    liveTimeEl.textContent = islandTimeEl.textContent = remainingSeconds > 0 ? formatClock(remainingSeconds) : 'Go';
+    progressBarEl.style.transform = `scaleX(${Math.max(0, remainingSeconds / totalSeconds)})`;
+  }
+  function startTimer() {
+    clearInterval(timerInterval);
+    timerInterval = setInterval(() => {
+      remainingSeconds = Math.max(0, remainingSeconds - 1);
+      paintTimer();
+      if (!remainingSeconds) {
+        clearInterval(timerInterval);
+        setTimeout(resetTimer, 2200);
+      }
+    }, 1000);
+  }
+  function resetTimer() {
+    totalSeconds = INITIAL_REST_SECONDS;
+    remainingSeconds = INITIAL_REST_SECONDS;
+    paintTimer();
+    startTimer();
+  }
+  document.getElementById('laPlus').addEventListener('click', () => {
+    remainingSeconds += 30;
+    totalSeconds = Math.max(totalSeconds, remainingSeconds);
+    paintTimer();
+    if (!timerInterval || !remainingSeconds) startTimer();
+  });
+  document.getElementById('laSkip').addEventListener('click', () => {
+    remainingSeconds = 0;
+    paintTimer();
+    clearInterval(timerInterval);
+    setTimeout(resetTimer, 2200);
+  });
+  const lockScreenEl = document.querySelector('.lock-screen');
+  new IntersectionObserver(([entry]) => {
+    if (entry.isIntersecting) {
+      if (remainingSeconds) startTimer();
+    } else {
+      clearInterval(timerInterval);
+    }
+  }).observe(lockScreenEl);
+  paintTimer();
+
+  const revealObserver = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('in');
+        revealObserver.unobserve(entry.target);
+      }
+    });
+  }, { rootMargin: '0px 0px -8% 0px' });
+  document.querySelectorAll('.rv').forEach(el => revealObserver.observe(el));
+})();
+</script>
 </body>
 </html>
