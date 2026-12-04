@@ -145,7 +145,8 @@ body:not(.home) footer p { margin: 0; }
 .hdr nav a.nl:hover { color: var(--chalk); }
 @media (min-width: 760px) { .hdr nav a.nl { display: inline; } }
 
-.btn {
+.btn,
+.home a.btn {
   display: inline-flex; align-items: center; gap: 10px; height: 46px; padding: 0 20px;
   background: var(--lime); color: var(--lime-ink); border-radius: 999px;
   font-weight: 600; font-size: 15px; letter-spacing: -.01em; white-space: nowrap;
