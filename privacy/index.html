@@ -20,8 +20,8 @@
 
     <main class="policy">
       <h1>LiftDay Privacy Policy</h1>
-      <p class="muted"><strong>Effective December 7, 2026</strong></p>
-      <p>LiftDay is a strength training log for iPhone. In short: <strong>your workouts stay yours.</strong> LiftDay has no accounts and no servers of its own. If you're signed into iCloud, LiftDay backs up your training log to your own private iCloud storage, which LiftDay's developer can't read. The only thing sent to a third-party service is anonymous counts of which features get used, and you can turn those off.</p>
+      <p class="muted"><strong>Effective December 17, 2026</strong></p>
+      <p>LiftDay is a strength training log for iPhone. In short: <strong>your workouts stay yours.</strong> LiftDay has no accounts and no servers of its own. If you're signed into iCloud, LiftDay backs up your training log to your own private iCloud storage, which LiftDay's developer can't read. LiftDay sends usage counts to TelemetryDeck unless you turn them off. You choose whether to export your training log, share a workout card or send feedback.</p>
       <h2>Your workouts and iCloud backup</h2>
       <p>Everything you put into LiftDay is stored on your iPhone:</p>
       <ul>
@@ -32,6 +32,10 @@
       <p>If you're signed into iCloud, LiftDay automatically backs up a compressed copy of this data to your <strong>private iCloud database</strong> (CloudKit) after finished workouts and when you leave the app, keeping the latest backup plus one daily copy for the last 7 days. This uses only your own Apple iCloud account; LiftDay's developer can't access or read it. You can turn automatic backup off at any time in <strong>Settings › Backup</strong>.</p>
       <p><strong>Nothing read from Apple Health is ever included in an iCloud backup</strong> — not body weight, not workouts from other apps, and no HealthKit data.</p>
       <p>You can also choose <strong>Save backup file</strong> in Settings to export a restorable copy to Files, AirDrop, or another location you pick. That file isn't encrypted and stays entirely under your control.</p>
+      <p>Backups include whether LiftDay saved a workout to Apple Health and when. These details come from LiftDay’s own record of the save.</p>
+      <h2>Importing, exporting and sharing</h2>
+      <p>LiftDay reads imported files on your iPhone. Imported workouts become part of your log and future backups. LiftDay doesn’t send imported workouts to Apple Health.</p>
+      <p>When you export a CSV file or copy workouts, apps you allow to read the file or clipboard can see them. A shared workout card includes the workout details and any photo shown in the preview. Check the preview before sending it.</p>
       <h2>The AI features</h2>
       <p>LiftDay's AI features, building a template from a description and writing your weekly review, use Apple Intelligence <strong>on your iPhone</strong>. What you type and your training numbers are processed on the device. They're never sent to LiftDay, to Apple or to anyone else for these features. On an iPhone without Apple Intelligence, you can build a template from a short form instead.</p>
       <h2>Apple Health</h2>
@@ -40,12 +44,12 @@
       <ul>
         <li><strong>reads your body weight</strong> to show it next to your training</li>
         <li><strong>reads your other workouts</strong>, only to check whether your Apple Watch already recorded the same session, so it's never saved twice</li>
-        <li><strong>saves each finished session</strong> to Apple Health as a workout (its type, start and end time), and deletes it from Health if you delete the session in LiftDay</li>
+        <li><strong>saves each workout you finish in LiftDay</strong> to Apple Health as a workout (its type, start and end time), and deletes it from Health if you delete the session in LiftDay</li>
         <li><strong>saves weigh-ins you add</strong> in LiftDay, and deletes them from Health if you delete them in LiftDay.</li>
       </ul>
       <p>Data from Apple Health is only ever used on your phone. LiftDay never sends it anywhere, never uses it for analytics or advertising, and never stores it in iCloud.</p>
       <h2>Anonymous usage counts</h2>
-      <p>To learn which features help people and where they get stuck, LiftDay sends anonymous counts to TelemetryDeck, an analytics service built for privacy. Each count is the name of something that happened, for example "a workout was finished" or "a weekly review was opened", sometimes with one fixed word such as "planned" or "kilograms".</p>
+      <p>To learn which features help people and where they get stuck, LiftDay sends anonymous counts to TelemetryDeck, an analytics service built for privacy. Each count includes the name of something that happened, for example "a workout was finished" or "a weekly review was opened", sometimes with one fixed word such as "planned" or "kilograms".</p>
       <p><strong>These counts never include:</strong></p>
       <ul>
         <li>any weight, rep count or body weight</li>
@@ -53,7 +57,7 @@
         <li>anything you type</li>
         <li>anything from Apple Health.</li>
       </ul>
-      <p>Each count also carries the app's version number and an anonymous ID. LiftDay makes this ID on your phone as a random value tied to nothing else, sends only a scrambled (hashed) form of it, and replaces it every 90 days. It lets the counts tell a returning person from a new one without knowing who anyone is. LiftDay doesn't use an advertising identifier, your device model, your location or any account. These counts aren't linked to you and aren't used to track you across apps or websites.</p>
+      <p>Each count includes the app version and build number, the time the count was sent, a random session ID that changes each time the app comes to the foreground, and an installation ID. LiftDay makes this ID on your phone as a random value tied to nothing else, sends only a scrambled (hashed) form of it, and replaces it every 90 days. It lets the counts tell a returning person from a new one without knowing who anyone is. LiftDay doesn't use an advertising identifier, your device model, your location or any account. These counts aren't linked to you and aren't used to track you across apps or websites.</p>
       <p><strong>To turn them off</strong>, open LiftDay, tap the gear on Today, and switch off <strong>Share anonymous usage data</strong> under Privacy. Once it's off, nothing is sent and the anonymous ID is deleted.</p>
       <h2>Crash reports</h2>
       <p>If you've chosen to share analytics with app developers in your iPhone's settings (Settings › Privacy &amp; Security › Analytics &amp; Improvements), Apple may send LiftDay's developer crash reports and performance data. Apple collects these and anonymizes them, and you control them there. LiftDay doesn't use any other crash reporting service.</p>
@@ -63,13 +67,13 @@
       <ul>
         <li>no LiftDay accounts or sign-in</li>
         <li>no ads and no advertising identifiers</li>
-        <li>no selling or sharing of your data</li>
+        <li>no selling your data or sharing it for advertising</li>
         <li>no tracking across other apps or websites.</li>
       </ul>
       <h2>Children</h2>
       <p>LiftDay isn't directed at children under 13 and doesn't knowingly collect personal information from them.</p>
       <h2>Deleting your data</h2>
-      <p>Deleting LiftDay deletes all data stored on your phone. If you used iCloud backup, your backups remain in your private iCloud storage until you delete them using <strong>Settings › Backup › Delete iCloud backups</strong> in LiftDay (or remove LiftDay's data in your iPhone's iCloud storage settings). Backup files you saved manually stay wherever you stored them until you delete them. Workouts and weigh-ins that LiftDay saved to Apple Health stay in Health until you delete them there. The anonymous usage counts can't be traced back to you, so there's nothing in them to delete.</p>
+      <p>Deleting LiftDay removes the app’s local data from your iPhone. If you used iCloud backup, your backups remain in your private iCloud storage until you delete them using <strong>Settings › Backup › Delete iCloud backups</strong> in LiftDay (or remove LiftDay's data in your iPhone's iCloud storage settings). Backup files you saved manually stay wherever you stored them until you delete them. Workouts and weigh-ins that LiftDay saved to Apple Health stay in Health until you delete them there. The anonymous usage counts can't be traced back to you, so there's nothing in them to delete.</p>
       <h2>Changes to this policy</h2>
       <p>If this policy changes, the new version is posted here with a new effective date.</p>
       <h2>Contact</h2>
