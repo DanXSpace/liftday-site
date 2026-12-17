@@ -25,6 +25,7 @@
 
 body {
   margin: 0;
+  overflow-x: clip;
   color: var(--chalk);
   background: var(--carbon);
   font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
@@ -367,6 +368,16 @@ h1 { font-size: 8.75cqw; }
 }
 
 .base a { margin-left: 2.5cqw; }
+
+@container (min-width: 1440px) {
+  article { margin-inline: calc(50% - 50vw); }
+
+  header { padding-inline: calc(50% - 44.5cqw); }
+  .editorial { padding-left: calc(50% - 44cqw); }
+  .bar { left: calc(50% + 25cqw); }
+  .tour { padding-inline: calc(50% - 50cqw); }
+  .progression, .base { padding-inline: calc(50% - 44cqw); }
+}
 
 @container (min-width: 661px) and (max-width: 790px) {
   .actions { align-items: flex-start; flex-direction: column; }
